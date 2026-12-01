@@ -8,7 +8,7 @@ public class Citizen {
 	private String occupation;
 	private String phoneNumber;
 	
-	
+	// Constructor
 	public Citizen() {
 		super();
 		// TODO Auto-generated constructor stub
